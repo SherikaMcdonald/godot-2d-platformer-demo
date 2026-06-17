@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c7cax21qykh3u"
+
+[deps]
+
+files=["res://docs/asset-review.type.translation", "res://docs/asset-review.purpose.translation", "res://docs/asset-review.quality.translation"]
+
+source_file="res://docs/asset-review.csv"
+dest_files=["res://docs/asset-review.type.translation", "res://docs/asset-review.purpose.translation", "res://docs/asset-review.quality.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dltqplcqwapmn"]
+
+[ext_resource type="Script" path="res://scripts/enemy_patrol.gd" id="1_3gvst"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_55jtl"]
+size = Vector2(50, 45)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mpr68"]
+size = Vector2(60, 55)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=834882251]
+collision_layer = 2
+script = ExtResource("1_3gvst")
+
+[node name="EnemyVisual" type="Polygon2D" parent="." unique_id=249624421]
+color = Color(0.9, 0.1, 0.15, 1)
+polygon = PackedVector2Array(-25, -45, 25, -45, 25, 0, -25, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1529158726]
+position = Vector2(0, -22)
+shape = SubResource("RectangleShape2D_55jtl")
+
+[node name="DamageArea" type="Area2D" parent="." unique_id=1186750111]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageArea" unique_id=59003121]
+position = Vector2(0, -22)
+shape = SubResource("RectangleShape2D_mpr68")

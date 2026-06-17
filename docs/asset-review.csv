@@ -1,0 +1,8 @@
+asset_or_system,type,purpose,quality_note
+Player,Character,Main controllable character,Readable shape and clear movement behavior
+Coins,Collectible,Score-based objective,Easy to identify and placed across the level
+Enemy,Hazard,Moving obstacle,Creates challenge for the player
+Hazards,Collision Object,Damage and respawn system,Clear danger zones
+Platforms,Level Design,Navigation and jumping challenge,Supports platformer movement
+Finish Gate,Goal,Level completion point,Clear end objective
+HUD,Interface,Shows score lives and messages,Supports gameplay feedback

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dug3ck71vwc71"]
+
+[ext_resource type="Script" path="res://scripts/player_controller.gd" id="1_p0vlq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v6fml"]
+size = Vector2(40, 60)
+
+[node name="Player" type="CharacterBody2D" unique_id=38265865]
+script = ExtResource("1_p0vlq")
+
+[node name="PlayerVisual" type="Polygon2D" parent="." unique_id=1947183659]
+color = Color(0.1, 0.35, 1, 1)
+polygon = PackedVector2Array(-20, -60, 20, -60, 20, 0, -20, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=642068321]
+position = Vector2(0, -30)
+shape = SubResource("RectangleShape2D_v6fml")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1832697028]
+position = Vector2(0, -80)
+zoom = Vector2(0.9, 0.9)
+position_smoothing_enabled = true
+position_smoothing_speed = 6.0

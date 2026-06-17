@@ -1,0 +1,15 @@
+# Godot project cache
+.godot/
+.import/
+
+# Export files
+export.cfg
+export_presets.cfg
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
